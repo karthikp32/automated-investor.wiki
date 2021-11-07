@@ -1,6 +1,5 @@
 Brainstorm of new features, bugs, and tests to satisfy theme (Created 11/06/2021-11/07/2021)
-1. See a projection of how much my money will return when put into each asset classes for given amount of time
-Ex. With a $1000 and a time horizon of 40 years, I would see an exponential graph that shows how much my money would be worth if I invested that money in Stocks, Real Estate, or Crypto based on general rates of growth - Easy
+1. See a projection of how much my money will return when put into each asset classes for given amount of time Ex. With a $1000 and a time horizon of 40 years, I want how much my money would be worth if I invested that $1000 into Stocks, Real Estate, or Crypto based on general rates of growth - Easy
 2. Information about how I should diversify my money across Stocks, Real Estate, and Crypto based on risk and other factors - Easy
 3. Information about the fundamentals of investing from legends like Warren Buffett and Charlie Munger - Easy
 4. An API that returns a projection about a house's value for a given amount of time from a model with 90% accuracy - Medium
